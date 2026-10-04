@@ -798,25 +798,4 @@ where `n` represents H1 through H5.
 
 ---
 
-# Appendix C – Project Evidence and Delivery
 
-- [x] CODESYS global variables — Figure 1.
-- [x] CODESYS Ladder — Figure 2.
-- [x] CODESYS HMI — Figure 3.
-- [x] OpenPLC Ladder and variable addresses — Figure 4.
-- [x] ESP32 GPIO mapping — Figure 5.
-- [x] Physical prototype photograph — Figure 6.
-- [x] Confirmed logical signal map — Figure 7.
-- [x] Simulation and physical test matrices — Sections 11 and 18.
-
-The test matrices record the author's laboratory results. The figures document the implementation; the operation demonstration is delivered separately as a video file in Teams.
-
-A detailed electrical schematic is not available; Section 19 provides the confirmed signal map.
-
----
-
-# Video Demonstration
-
-The demonstration video will be submitted **as a file directly in the Teams assignment**.
-
-It presents the project objective, truth table and Boolean logic, CODESYS Ladder and HMI operation, OpenPLC variable and GPIO mapping, the physical prototype, normal and inconsistent sensor states, Start/Stop operation, results and conclusions.
