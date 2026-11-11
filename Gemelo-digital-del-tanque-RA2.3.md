@@ -61,6 +61,8 @@ La rama IoT requiere iniciar el puente con mando habilitado. El operador mantien
 | Ubidots STEM a banco | Leer una orden nueva y publicar la respuesta del ESP32 | La orden 4 llegó por la API v2 al ESP32. Ubidots aceptó H3, fuente 110, efectiva 111 y mando activo. STOP apagó las salidas |
 | Tablero web | Abrir el dispositivo y guardar un tablero en STEM | La interfaz de dispositivos devolvió HTTP 402 y la creación del tablero falló. La verificación de telemetría y mando se realizó por la API |
 
+Para repetir el ensayo mientras el tablero web devuelve HTTP 402, inicia el puente en modo de prueba con Ubidots habilitado. Usa `iot 4` para publicar la orden de nivel alto y `iot estado` para leer la respuesta guardada en Ubidots. La [guía de pruebas y entrega](https://github.com/Limao0521/industrial-iot-tank-monitoring/blob/main/digital-twin/docs/Validacion-y-entrega.md) detalla los pasos, resultados esperados y archivos de entrega.
+
 [Código, arranque y configuración del tablero](https://github.com/Limao0521/industrial-iot-tank-monitoring/tree/main/digital-twin)
 
 [Guion para la sustentación de cinco minutos](https://github.com/Limao0521/industrial-iot-tank-monitoring/blob/main/digital-twin/docs/Sustentacion-5-min.md)
