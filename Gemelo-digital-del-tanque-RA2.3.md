@@ -56,7 +56,7 @@ La rama IoT requiere iniciar el puente con mando habilitado. El operador mantien
 | Mando Modbus local | Orden 4 con fuente 110, regreso al soltar START | ESP32 devolvió efectiva 111 y H3, después efectiva 110 y H1 |
 | Puente IoT con API simulada | La orden llega a COM9 y la telemetría refleja el estado aplicado | Orden 4 produjo H3 en el ESP32 real y el puente generó el reporte con efectiva 111. Prueba sin cuenta Ubidots |
 | Pérdida de entradas de prueba | Cinco segundos sin refresco apagan las salidas | ESP32 devolvió sistema inactivo, estado 0 |
-| Banco a CODESYS | Comparar el estado del ESP32 con la HMI | Compiló sin errores ni advertencias. El runtime local exige activar la administración de usuarios y crear un administrador para iniciar sesión |
+| Banco a CODESYS Control Win | Leer por Modbus los registros del ESP32 desde la aplicación de la HMI | La copia de prueba compiló, se descargó y arrancó. Con el ESP32 en STOP, CODESYS leyó `GVL.ModbusOK = TRUE` y `GVL.SerialInputs = TRUE` a través de `127.0.0.1:1502`. La prueba en línea confirmó el enlace y el origen USB |
 | Banco a Ubidots STEM | Publicar el mismo estado H y la misma máscara | Ubidots aceptó H1 con fuente y efectiva 110 desde COM9 |
 | Ubidots STEM a banco | Leer una orden nueva y publicar la respuesta del ESP32 | La orden 4 llegó por la API v2 al ESP32. Ubidots aceptó H3, fuente 110, efectiva 111 y mando activo. STOP apagó las salidas |
 | Tablero web | Abrir el dispositivo y guardar un tablero en STEM | La interfaz de dispositivos devolvió HTTP 402 y la creación del tablero falló. La verificación de telemetría y mando se realizó por la API |
