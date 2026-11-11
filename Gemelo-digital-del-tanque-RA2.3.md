@@ -54,6 +54,7 @@ La rama IoT requiere iniciar el puente con mando habilitado. El operador mantien
 | ESP32 a puente TCP | Leer H1 por TCP con entrada 110 y START por USB | FC04 devolvió fuente 110, efectiva 110, H1 y origen USB |
 | ESP32 real con entradas USB | Ocho combinaciones y prioridad de STOP | 8/8 respuestas FC04 esperadas. START y STOP simultáneos devolvieron estado 0 |
 | Mando Modbus local | Orden 4 con fuente 110, regreso al soltar START | ESP32 devolvió efectiva 111 y H3, después efectiva 110 y H1 |
+| Puente IoT con API simulada | La orden llega a COM9 y la telemetría refleja el estado aplicado | Orden 4 produjo H3 en el ESP32 real y el puente generó el reporte con efectiva 111. Prueba sin cuenta Ubidots |
 | Pérdida de entradas de prueba | Cinco segundos sin refresco apagan las salidas | ESP32 devolvió sistema inactivo, estado 0 |
 | Banco a CODESYS | Comparar el estado del ESP32 con la HMI | Pendiente de prueba de integración en línea |
 | Banco a Ubidots | Ver el mismo estado H y la misma máscara publicados | Pendiente de prueba con cuenta Ubidots |
