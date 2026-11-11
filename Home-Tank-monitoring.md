@@ -1,5 +1,7 @@
 # Industrial Automation – Chemical Tank Level Monitoring
 
+[Continuación del proyecto: gemelo digital RA2.3](Gemelo-digital-del-tanque-RA2.3)
+
 ## 1. Introduction
 
 Industrial automation allows physical processes to be monitored and controlled through sensors, programmable logic controllers (PLCs), actuators, and Human-Machine Interfaces (HMIs).
